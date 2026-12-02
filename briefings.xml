@@ -6,7 +6,7 @@
     <description>The Critical Minerals Journal (CMJ) is a strategic intelligence briefing on critical minerals, with weekly in-depth overviews of rare earths, uranium, copper, lithium and others. Independent. Opinionated. Evidence-based.</description>
     <language>en</language>
     <atom:link href="https://56dttprwvg-lab.github.io/cmj-feeds/briefings.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 17:30:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:30:02 GMT</lastBuildDate>
     <item>
       <title>[CW48] Copper supply keeps missing its dates + Congo's second Cobalt ban buys less</title>
       <link>https://www.criticalmineralsjournal.com/p/cw48-copper-supply-keeps-missing-its-dates-congo-s-second-cobalt-ban-buys-less</link>
@@ -14,10 +14,10 @@
       <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
       <description>BHP moved its South Australian target back five years, Codelco cut guidance again, and Congo reached for a lever that is already shorter.</description>
       <dc:creator>Critical Minerals Journal</dc:creator>
-      <category>cobalt</category>
       <category>copper</category>
-      <category>critical minerals</category>
+      <category>cobalt</category>
       <category>geopolitics</category>
+      <category>critical minerals</category>
       <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/930e61cc-3762-4ed9-8113-60ab2be1dc89/CW48_CriticalMineralsJournal_Cover__1_.png?t=1796180645" />
     </item>
     <item>
@@ -28,8 +28,8 @@
       <description>Copper fell 15% in three weeks while China paid a record premium to import it. Much of the metal is sitting in US warehouses, waiting on a tariff nobody has decided. And China's largest Dysprosium month in our customs series went to South Korea, with nothing for the United States.</description>
       <dc:creator>Critical Minerals Journal</dc:creator>
       <category>copper</category>
-      <category>critical minerals</category>
       <category>rare earth elements (rees)</category>
+      <category>critical minerals</category>
       <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/97d4b9cc-05fb-4603-90e3-8f2e270fb083/CW47_CriticalMineralsJournal_Cover_B_W.png?t=1795571079" />
     </item>
     <item>
@@ -63,9 +63,9 @@
       <pubDate>Wed, 04 Nov 2026 09:00:00 GMT</pubDate>
       <description>More than half of Lynas' output now sells under a floor the August spot sat below. Who pays the gap decides where the Rare Earth premium went.</description>
       <dc:creator>Critical Minerals Journal</dc:creator>
+      <category>rare earth elements (rees)</category>
       <category>copper</category>
       <category>critical minerals</category>
-      <category>rare earth elements (rees)</category>
       <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/564574d5-4ac5-42ad-aaea-b52a49059a21/CW44_CriticalMineralsJournal_Cover_BW__1_.png?t=1794364709" />
     </item>
     <item>
@@ -75,9 +75,9 @@
       <pubDate>Wed, 28 Oct 2026 09:00:00 GMT</pubDate>
       <description>One oxide now has two prices, and a US magnet plant's anchor buyer walked.</description>
       <dc:creator>Critical Minerals Journal</dc:creator>
-      <category>critical minerals</category>
-      <category>geopolitics</category>
       <category>rare earth elements (rees)</category>
+      <category>geopolitics</category>
+      <category>critical minerals</category>
       <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/d1761c5c-cfc8-43b3-877e-56ce6d973405/CW43_CriticalMineralsJournal_Cover__2_.png?t=1793150521" />
     </item>
     <item>
@@ -88,8 +88,8 @@
       <description>The two biggest binding supply contracts we found this week went to commodity traders, and neither one says where the material will end up.</description>
       <dc:creator>Critical Minerals Journal</dc:creator>
       <category>lithium</category>
-      <category>geopolitics</category>
       <category>rare earth elements (rees)</category>
+      <category>geopolitics</category>
       <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/7ca1e7de-7b5d-4761-b6a6-33739cd77d9d/CW42_Critical_Minerals_Journal_Cover__2_.png?t=1792548825" />
     </item>
     <item>
@@ -99,8 +99,8 @@
       <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
       <description>China kept its sulfuric acid at home too, and a smelter in the Congo is now selling acid for about US$900 a tonne.</description>
       <dc:creator>Critical Minerals Journal</dc:creator>
-      <category>geopolitics</category>
       <category>rare earth elements (rees)</category>
+      <category>geopolitics</category>
       <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/24ecb200-f089-42aa-930f-8f8ab012d605/CW41_Critical_Minerals_Journal_Cover__2_.png?t=1791947206" />
     </item>
     <item>
@@ -121,8 +121,8 @@
       <pubDate>Wed, 30 Sep 2026 09:00:00 GMT</pubDate>
       <description>From January 1st, a US defense buyer cannot take Chinese-mined magnet material anyway, so the January 10th decision lands on everyone else.</description>
       <dc:creator>Critical Minerals Journal</dc:creator>
-      <category>geopolitics</category>
       <category>rare earth elements (rees)</category>
+      <category>geopolitics</category>
       <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/16d6e5d2-db78-429c-abd9-4439cd05ee84/CW39_Critical_Minerals_Journal_Cover.png?t=1791340596" />
     </item>
   </channel>
