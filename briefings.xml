@@ -6,7 +6,20 @@
     <description>The Critical Minerals Journal (CMJ) is a strategic intelligence briefing on critical minerals, with weekly in-depth overviews of rare earths, uranium, copper, lithium and others. Independent. Opinionated. Evidence-based.</description>
     <language>en</language>
     <atom:link href="https://56dttprwvg-lab.github.io/cmj-feeds/briefings.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 25 Nov 2026 11:30:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:00:02 GMT</lastBuildDate>
+    <item>
+      <title>[CW48] Copper supply keeps missing its dates + Congo's second Cobalt ban buys less</title>
+      <link>https://www.criticalmineralsjournal.com/p/cw48-copper-supply-keeps-missing-its-dates-congo-s-second-cobalt-ban-buys-less</link>
+      <guid isPermaLink="true">https://www.criticalmineralsjournal.com/p/cw48-copper-supply-keeps-missing-its-dates-congo-s-second-cobalt-ban-buys-less</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
+      <description>BHP moved its South Australian target back five years, Codelco cut guidance again, and Congo reached for a lever that is already shorter.</description>
+      <dc:creator>Critical Minerals Journal</dc:creator>
+      <category>cobalt</category>
+      <category>copper</category>
+      <category>critical minerals</category>
+      <category>geopolitics</category>
+      <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/930e61cc-3762-4ed9-8113-60ab2be1dc89/CW48_CriticalMineralsJournal_Cover__1_.png?t=1796180645" />
+    </item>
     <item>
       <title>[CW47] Copper is in the wrong country + China's Dysprosium went to Korea, not the US</title>
       <link>https://www.criticalmineralsjournal.com/p/cw47-copper-is-in-the-wrong-country-china-dysprosium-went-to-korea-not-the-us</link>
@@ -111,18 +124,6 @@
       <category>geopolitics</category>
       <category>rare earth elements (rees)</category>
       <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/16d6e5d2-db78-429c-abd9-4439cd05ee84/CW39_Critical_Minerals_Journal_Cover.png?t=1791340596" />
-    </item>
-    <item>
-      <title>[CW38] The state bought the company. Someone else bought the metal.</title>
-      <link>https://www.criticalmineralsjournal.com/p/cw38-the-state-bought-the-company-someone-else-bought-the-metal</link>
-      <guid isPermaLink="true">https://www.criticalmineralsjournal.com/p/cw38-the-state-bought-the-company-someone-else-bought-the-metal</guid>
-      <pubDate>Wed, 23 Sep 2026 09:00:00 GMT</pubDate>
-      <description>A shareholding is not a supply contract, and this week only one government appeared to notice.</description>
-      <dc:creator>Critical Minerals Journal</dc:creator>
-      <category>tungsten</category>
-      <category>geopolitics</category>
-      <category>rare earth elements (rees)</category>
-      <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/b7547d41-c4dc-471f-9ddd-91752e2b9bc7/CW38_Critical_Minerals_Journal_Cover__2_.png.png?t=1790736181" />
     </item>
   </channel>
 </rss>
