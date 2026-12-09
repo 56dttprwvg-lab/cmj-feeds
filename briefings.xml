@@ -6,7 +6,16 @@
     <description>The Critical Minerals Journal (CMJ) is a strategic intelligence briefing on critical minerals, with weekly in-depth overviews of rare earths, uranium, copper, lithium and others. Independent. Opinionated. Evidence-based.</description>
     <language>en</language>
     <atom:link href="https://56dttprwvg-lab.github.io/cmj-feeds/briefings.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 23:30:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:00:02 GMT</lastBuildDate>
+    <item>
+      <title>[CW49] The Pentagon kept its magnet waiver + a US enrichment license is not a plant</title>
+      <link>https://www.criticalmineralsjournal.com/p/cw49-the-pentagon-kept-its-magnet-waiver-a-us-enrichment-license-is-not-a-plant</link>
+      <guid isPermaLink="true">https://www.criticalmineralsjournal.com/p/cw49-the-pentagon-kept-its-magnet-waiver-a-us-enrichment-license-is-not-a-plant</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
+      <description>The January 1 ban on Chinese-origin magnets, Tungsten and Tantalum in US defense contracts still stands, but it now has an exit. America's first new enrichment license in more than a decade went to a plant with no investment decision, whose first product would be natural Uranium. And Thailand just cut a chemical route into Myanmar's rare earth mines, while a third of China's imports on the main customs line for that feed come from Laos, which the order does not name.</description>
+      <dc:creator>Critical Minerals Journal</dc:creator>
+      <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/8871929a-8f20-46b7-b328-388fe1268622/CW49_CriticalMineralsJournal_Cover.png?t=1796779209" />
+    </item>
     <item>
       <title>[CW48] Copper supply keeps missing its dates + Congo's second Cobalt ban buys less</title>
       <link>https://www.criticalmineralsjournal.com/p/cw48-copper-supply-keeps-missing-its-dates-congo-s-second-cobalt-ban-buys-less</link>
@@ -113,17 +122,6 @@
       <category>geopolitics</category>
       <category>rare earth elements (rees)</category>
       <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/3ecb3ee4-d687-4684-836a-9fd52894b7ed/CW40_CriticalMineralsJournal_Cover__1_.png?t=1791947206" />
-    </item>
-    <item>
-      <title>[CW39] Trump-Xi outcome: China moved its deadline, but America's own rule moves first</title>
-      <link>https://www.criticalmineralsjournal.com/p/cw39-trump-xi-summit-outcome-china-moved-its-deadline-but-america-s-own-rule-moves-first</link>
-      <guid isPermaLink="true">https://www.criticalmineralsjournal.com/p/cw39-trump-xi-summit-outcome-china-moved-its-deadline-but-america-s-own-rule-moves-first</guid>
-      <pubDate>Wed, 30 Sep 2026 09:00:00 GMT</pubDate>
-      <description>From January 1st, a US defense buyer cannot take Chinese-mined magnet material anyway, so the January 10th decision lands on everyone else.</description>
-      <dc:creator>Critical Minerals Journal</dc:creator>
-      <category>rare earth elements (rees)</category>
-      <category>geopolitics</category>
-      <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/16d6e5d2-db78-429c-abd9-4439cd05ee84/CW39_Critical_Minerals_Journal_Cover.png?t=1791340596" />
     </item>
   </channel>
 </rss>
