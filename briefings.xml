@@ -6,7 +6,20 @@
     <description>The Critical Minerals Journal (CMJ) is a strategic intelligence briefing on critical minerals, with weekly in-depth overviews of rare earths, uranium, copper, lithium and others. Independent. Opinionated. Evidence-based.</description>
     <language>en</language>
     <atom:link href="https://56dttprwvg-lab.github.io/cmj-feeds/briefings.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 17:30:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:00:02 GMT</lastBuildDate>
+    <item>
+      <title>[CW50] Zimbabwe's Lithium ban was shipped in advance + Canada's C$15.7 billion added C$8.3 billion</title>
+      <link>https://www.criticalmineralsjournal.com/p/cw50-zimbabwe-s-lithium-ban-was-shipped-in-advance-canada-s-c-15-7-billion-added-c-8-3-billion-ea84</link>
+      <guid isPermaLink="true">https://www.criticalmineralsjournal.com/p/cw50-zimbabwe-s-lithium-ban-was-shipped-in-advance-canada-s-c-15-7-billion-added-c-8-3-billion-ea84</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate>
+      <description>The ore left before the rule took effect, and the price fell while it did. In the same week, Canada announced a round of deals worth roughly twice what it added to its own running total.</description>
+      <dc:creator>Critical Minerals Journal</dc:creator>
+      <category>lithium</category>
+      <category>copper</category>
+      <category>critical minerals</category>
+      <category>geopolitics</category>
+      <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/fed41fd2-3a6a-42d3-8eb0-114bf9257ca8/CW50_CriticalMineralsJournal_Cover__1_.png?t=1797394324" />
+    </item>
     <item>
       <title>[CW49] The Pentagon kept its magnet waiver + a US enrichment license is not a plant</title>
       <link>https://www.criticalmineralsjournal.com/p/cw49-the-pentagon-kept-its-magnet-waiver-a-us-enrichment-license-is-not-a-plant</link>
@@ -114,17 +127,6 @@
       <category>rare earth elements (rees)</category>
       <category>geopolitics</category>
       <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/24ecb200-f089-42aa-930f-8f8ab012d605/CW41_Critical_Minerals_Journal_Cover__2_.png?t=1791947206" />
-    </item>
-    <item>
-      <title>[CW40] The price of a yes: China asks for Copper to clear Anglo-Teck</title>
-      <link>https://www.criticalmineralsjournal.com/p/cw40-china-asks-anglo-teck-for-copper-concentrate-merger-approval-supply-remedy</link>
-      <guid isPermaLink="true">https://www.criticalmineralsjournal.com/p/cw40-china-asks-anglo-teck-for-copper-concentrate-merger-approval-supply-remedy</guid>
-      <pubDate>Wed, 07 Oct 2026 09:00:00 GMT</pubDate>
-      <description>Brazil, Ghana and Panama sat between a deal and a tonne this week. China asked for the tonnes.</description>
-      <dc:creator>Critical Minerals Journal</dc:creator>
-      <category>geopolitics</category>
-      <category>rare earth elements (rees)</category>
-      <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/3ecb3ee4-d687-4684-836a-9fd52894b7ed/CW40_CriticalMineralsJournal_Cover__1_.png?t=1791947206" />
     </item>
   </channel>
 </rss>
