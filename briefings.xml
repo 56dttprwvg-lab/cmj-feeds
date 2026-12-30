@@ -6,7 +6,22 @@
     <description>The Critical Minerals Journal (CMJ) is a strategic intelligence briefing on critical minerals, with weekly in-depth overviews of rare earths, uranium, copper, lithium and others. Independent. Opinionated. Evidence-based.</description>
     <language>en</language>
     <atom:link href="https://56dttprwvg-lab.github.io/cmj-feeds/briefings.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 09:00:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:02 GMT</lastBuildDate>
+    <item>
+      <title>[CW52] 2026 wrap-up + 2027 judgments: what we got right, what we got wrong and what to expect</title>
+      <link>https://www.criticalmineralsjournal.com/p/cw52-2026-wrap-up-2027-judgments-what-we-got-right-what-we-got-wrong-and-what-to-expect</link>
+      <guid isPermaLink="true">https://www.criticalmineralsjournal.com/p/cw52-2026-wrap-up-2027-judgments-what-we-got-right-what-we-got-wrong-and-what-to-expect</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+      <description>The year the deadlines moved, and the licenses did not, and five judgments you can hold us to in 2027.</description>
+      <dc:creator>Critical Minerals Journal</dc:creator>
+      <category>critical minerals</category>
+      <category>geopolitics</category>
+      <category>copper</category>
+      <category>lithium</category>
+      <category>rare earth elements (rees)</category>
+      <category>uranium</category>
+      <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/d1c768d6-f654-4cef-b330-020cd21ba513/CW52_CriticalMineralsJournal_Cover.png.png?t=1798596041" />
+    </item>
     <item>
       <title>[CW51] USA Rare Earth chose dilution over US$1.6B + US-Brazil tensions + China ships US Terbium again</title>
       <link>https://www.criticalmineralsjournal.com/p/cw51-usa-rare-earth-chose-dilution-over-us-1-6b-us-brazil-tensions-china-ships-us-terbium-again</link>
@@ -117,18 +132,6 @@
       <category>geopolitics</category>
       <category>critical minerals</category>
       <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/d1761c5c-cfc8-43b3-877e-56ce6d973405/CW43_CriticalMineralsJournal_Cover__2_.png?t=1793150521" />
-    </item>
-    <item>
-      <title>[CW42] Binding offtakes secure the buyer, not the destination</title>
-      <link>https://www.criticalmineralsjournal.com/p/cw42-binding-offtakes-secure-the-buyer-not-the-destination</link>
-      <guid isPermaLink="true">https://www.criticalmineralsjournal.com/p/cw42-binding-offtakes-secure-the-buyer-not-the-destination</guid>
-      <pubDate>Wed, 21 Oct 2026 09:00:00 GMT</pubDate>
-      <description>The two biggest binding supply contracts we found this week went to commodity traders, and neither one says where the material will end up.</description>
-      <dc:creator>Critical Minerals Journal</dc:creator>
-      <category>lithium</category>
-      <category>rare earth elements (rees)</category>
-      <category>geopolitics</category>
-      <media:thumbnail url="https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/7ca1e7de-7b5d-4761-b6a6-33739cd77d9d/CW42_Critical_Minerals_Journal_Cover__2_.png?t=1792548825" />
     </item>
   </channel>
 </rss>
